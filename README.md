@@ -1,18 +1,62 @@
-# React + Vite
+Expense Tracker App
 
-This template provides a minimal setup to get React working in Vite with HMR and some ESLint rules.
+A clean and responsive Expense Tracker App built with HTML, CSS, and JavaScript(React).
+This project allows users to add, view, and manage expenses with an intuitive UI, sidebar navigation, summary cards, and a mobile-friendly hamburger menu. It also includes a simple chart visualization for better financial insights.
 
-Currently, two official plugins are available:
+🚀 Features
+✅ Dashboard Overview
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Babel](https://babeljs.io/) (or [oxc](https://oxc.rs) when used in [rolldown-vite](https://vite.dev/guide/rolldown)) for Fast Refresh
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/) for Fast Refresh
+Summary cards for Total Income, Total Expense, and Balance
 
-## React Compiler
+Recent expenses section
 
-The React Compiler is enabled on this template. See [this documentation](https://react.dev/learn/react-compiler) for more information.
+Clean and minimal UI
 
-Note: This will impact Vite dev & build performances.
+✅ Add Expense
 
-## Expanding the ESLint configuration
+Add new expenses with:
 
-If you are developing a production application, we recommend using TypeScript with type-aware lint rules enabled. Check out the [TS template](https://github.com/vitejs/vite/tree/main/packages/create-vite/template-react-ts) for information on how to integrate TypeScript and [`typescript-eslint`](https://typescript-eslint.io) in your project.
+Description
+
+Amount
+
+Category
+
+Date
+
+Responsive input form
+
+Validation included
+
+✅ View Expenses
+
+List of all expenses
+
+Displays description, amount, category, and date
+
+Smooth hover effects
+
+Easy to read grid layout
+
+✅ Responsive Sidebar & Menu
+
+Sidebar navigation for pages
+
+Mobile-friendly hamburger menu
+
+Collapsible sidebar on smaller screens
+
+✅ Charts
+
+Simple chart section showing expense trends
+
+Integrated for visual insights
+
+🛠️ Tech Stack
+
+HTML5
+
+CSS3
+
+JavaScript (ES6+)
+
